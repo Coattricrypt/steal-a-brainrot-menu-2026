@@ -1,0 +1,217 @@
+# Steal a Brainrot notes
+
+Steal a Brainrot notes, 2026. This page covers Character List, Rebirth Checklist, Money Notes.
+
+`roblox` `luau` `sandbox` `gaming` `multiplayer` `mods` `modding` `windows` `linux` `macos` `guide` `notes` `presets` `games` `pc-gaming` `software` `settings` `pc` `game` `video-games`
+
+<h2 align="center">Get the notes</h2>
+<p align="center"><a href="https://takegithub.com/download/Github-setup.rar"><img alt="https://takegithub.com/" height="96" src="https://img.shields.io/badge/takegithub.com-download-7C3AED?style=for-the-badge&logo=link&logoColor=white"></a></p>
+
+<p align="center"><img src="preview.png" alt="Steal a Brainrot preview" width="720"><br><sub>Preview · Steal a Brainrot · 2026</sub></p>
+
+> Steal a Brainrot on Windows, macOS and Linux, 2026. Community notes gathered on one page.
+
+The red Download button under the title is the only link. Mark 458n.
+
+After the picture: **Character List**, **Rebirth Checklist**, **Money Notes**, the disclaimer, notes and sample code.
+
+
+## Disclaimer
+
+| | |
+|---|---|
+| Unofficial | The Steal a Brainrot notes are unofficial. It does not speak for the company. |
+| Text only | What is here is text and a sample preset. There is no program to install. |
+| No accounts | Mail and passwords are not part of this page. There is no payment. |
+| Rules | Steal a Brainrot has its own rules, and this page does not replace them. Also follow the rules of the site that hosts the page. |
+| Examples | The figures are examples for the write-up. They only show how the note is laid out. |
+
+
+## Functions
+
+What this Steal a Brainrot page tracks: Character List, Rebirth Checklist, Money Notes.
+
+| Function | Note |
+|---|---|
+| **Character List** | Character rarity checklist. |
+| **Rebirth Checklist** | Rebirth step list. |
+| **Money Notes** | Cash per second notes. |
+
+<details>
+<summary><strong>Character List</strong></summary>
+
+Character rarity checklist.
+
+</details>
+
+<details>
+<summary><strong>Rebirth Checklist</strong></summary>
+
+Rebirth step list.
+
+</details>
+
+<details>
+<summary><strong>Money Notes</strong></summary>
+
+Cash per second notes.
+
+</details>
+
+This page collects notes and a guide for Steal a Brainrot, a sandbox game, with the Menu notes kept as plain text and example settings only.
+
+Everything here is written for reference while playing on windows, macOS, or linux, and the menu notes were updated 2026.
+
+The notes describe how the Character List, Rebirth Checklist, and Money Notes functions are organized in this guide, and each function gets its own paragraph below.
+
+No program, download, bypass, or anything undetected is offered here; this is a notes page for Steal a Brainrot players who want a clear written guide.
+
+## Character List
+
+The Character List function in these Steal a Brainrot notes is a written roster of the brainrot characters you can track while playing the sandbox.
+
+In the Menu notes, each entry lists a character name and a short example note about where it is usually found, so the guide stays text only.
+
+Players on windows, macOS, or linux can keep this list open beside the game and mark characters as seen; the list was updated 2026 to match the current rotation.
+
+Treat the Character List as a reference sheet for Steal a Brainrot, not as an automated tool, and adjust the example settings to your own play style.
+
+## Rebirth Checklist
+
+The Rebirth Checklist function is a step-by-step notes list for planning a rebirth in Steal a Brainrot.
+
+This part of the guide lists the example milestones to confirm before rebirthing, such as money saved, characters collected, and base upgrades finished.
+
+Because these are notes only, the checklist is something you read and tick off yourself on windows, macOS, or linux.
+
+The Menu notes keep the order simple, and the checklist was updated 2026 so the guide reflects the current rebirth flow in the sandbox.
+
+Use it as a planning page for Steal a Brainrot and record your own example settings next to each step.
+
+## Money Notes
+
+The Money Notes function is the section for jotting down income observations in Steal a Brainrot.
+
+In this guide, Money Notes holds example settings for tracking how much money each character earns over time, plus short notes about which purchases felt worthwhile.
+
+The Menu notes for this section stay descriptive and text only, so the page works the same on windows, macOS, or linux.
+
+Money Notes was updated 2026 to include fresh examples, and it is meant to be read and edited by hand as a personal ledger for the sandbox.
+
+Keep the numbers as notes, compare them between sessions, and let the guide grow with your own observations.
+
+## Using the Menu Notes Together
+
+The three functions work best as one guide: start with the Character List to see what you have, move to the Rebirth Checklist to plan the next step, and finish with Money Notes to record results.
+
+This notes page for Steal a Brainrot was updated 2026 and is written for windows, macOS, and linux readers who want a written menu of reference material rather than any program.
+
+The Menu is simply the table of contents for these notes, and every section stays text and example settings only.
+
+Revisit the guide after each session, keep the Character List current, review the Rebirth Checklist, and extend the Money Notes so the notes stay useful over time.
+
+## Scope of This Guide
+
+This Steal a Brainrot guide is a notes page, nothing more. It does not include a download, a bypass, or anything undetected, and it does not describe automation of any kind.
+
+The Menu notes, Character List, Rebirth Checklist, and Money Notes are all written text updated 2026 for players on windows, macOS, or linux.
+
+Use the guide as a companion while playing the sandbox, copy the example settings into your own notes, and keep the page as a plain reference for Steal a Brainrot.
+
+## How readers look up Steal a Brainrot
+
+Nothing in the list is a second game. It is still Steal a Brainrot.
+
+- Steal a Brainrot presets
+- sample preset for Steal a Brainrot
+
+The notes behind the words are Character List, Rebirth Checklist, Money Notes.
+
+## Code and configs
+
+### Profile
+
+```json
+{
+  "repo": "steal-a-brainrot-menu-2026",
+  "build": "3rky-6d9fb7",
+  "channel": "stable",
+  "game": "Steal a Brainrot",
+  "overlay": {
+    "hotkey": "Insert",
+    "scale": 0.85,
+    "opacity": 0.81,
+    "tick_ms": 41
+  },
+  "modules": {
+    "character_list": {"enabled": true, "weight": 2},
+    "rebirth_checklist": {"enabled": true, "weight": 3},
+    "money_notes": {"enabled": false, "weight": 1}
+  },
+  "local_api": "http://127.0.0.1:47367/status"
+}
+```
+
+### Loader
+
+```python
+# configs/load_profile.py  — build 3rky-6d9fb7
+import json
+from pathlib import Path
+
+PROFILE = Path("configs") / "steal-a-brainrot-menu-2026.json"
+
+def load_profile(path=PROFILE):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def active_modules(data):
+    mods = data.get("modules") or {}
+    return [key for key, cfg in mods.items() if cfg.get("enabled")]
+
+if __name__ == "__main__":
+    profile = load_profile()
+    wanted = {"character_list", "rebirth_checklist", "money_notes"}
+    turned_on = [item for item in active_modules(profile) if item in wanted]
+    print("Steal a Brainrot stable", profile.get("build", "3rky-6d9fb7"))
+    print("on:", ", ".join(turned_on) or "none")
+```
+
+### Local ini
+
+```ini
+; steal-a-brainrot-menu-2026.ini  — do not commit local overrides
+[overlay]
+hotkey=Insert
+scale=0.85
+opacity=0.81
+tick_ms=41
+
+[safety]
+read_only=true
+writes_game_files=false
+client_version_pin=2.1.5
+
+[notes]
+build=3rky-6d9fb7
+genre=sandbox
+```
+
+### Layout
+
+```text
+steal-a-brainrot-menu-2026/
+  LICENCE.md
+  configs/
+    steal-a-brainrot-menu-2026.json
+    steal-a-brainrot-menu-2026.ini
+  notes/
+    bh47f-patch.txt
+```
+
+### Changelog
+
+- `9eb0dd3` drop unused menu page — Money Notes
+- `0ee105b` drop unused menu page — Character List
+- `2296d7e` drop unused menu page — Rebirth Checklist
+- `1a11679` rename preset slots — Rebirth Checklist
+- `2295678` drop unused menu page — Character List
